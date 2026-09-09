@@ -10,6 +10,6 @@ timezone: America/New_York
 contact_email: cribb.tutoring@gmail.com
 area: Raleigh/Durham/Chapel Hill, NC
 repository: cribb/tutoring-site
-url: https://cribb.github.io
-baseurl: "/cribb-tutoring"
+url: https://cribbtutoring.com
+baseurl: ""
 logo: /assets/social-card.png   # used by jekyll-seo-tag
